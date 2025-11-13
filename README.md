@@ -43,11 +43,7 @@ Includes **multiple difficulty levels**, **dynamic scoring**, and **special card
 
 ## 👥 Contributors
 Developed as part of a **team project** during the **first year** of university studies.  
-*(Add all team members’ names here if you wish)*
-
----
-
-## 📚 License
-This project is for educational purposes only.
+Thomas Vasilas
+Ioanna Zaharaki
 
 
