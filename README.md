@@ -43,7 +43,7 @@ Includes **multiple difficulty levels**, **dynamic scoring**, and **special card
 
 ## 👥 Contributors
 Developed as part of a **team project** during the **first year** of university studies.  
-Thomas Vasilas
+Thomas Vasilas <br>
 Ioanna Zaharaki
 
 
